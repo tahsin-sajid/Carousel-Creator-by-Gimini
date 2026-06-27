@@ -38,7 +38,7 @@ export const SlideRenderer: React.FC<SlideRendererProps> = ({
     justifyContent: 'space-between',
     padding: dimensions === '1200x1500' ? '90px 80px' : '80px 70px',
     boxSizing: 'border-box',
-    fontFamily: '"Space Grotesk", "Inter", sans-serif',
+    fontFamily: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
   };
 
   const isLight = slide.themeMode === 'light_editorial';
