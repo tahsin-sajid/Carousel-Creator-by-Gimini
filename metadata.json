@@ -1,0 +1,6 @@
+{
+  "name": "LinkedIn Infographic Studio",
+  "description": "Create detailed 1080x1350 LinkedIn infographic carousels with diagrams, arrows, boxes, and custom brand colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
